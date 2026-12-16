@@ -7,7 +7,7 @@ import utils as U
 
 KELOMPOK = "Kelompok 4"
 ANGGOTA = [("Ana Khoirunnisa", "241011401768"),
-           ("Dandi Heskyansah Setiawan", "NIM-ANGGOTA-2")]  # <- isi NIM Dandi
+           ("Dandi Heskyansah Setiawan", "241011403096")]
 KELAS = "05TPLE012"
 DOSEN = "Farizi Ilham, S.Kom., M.Kom."
 
