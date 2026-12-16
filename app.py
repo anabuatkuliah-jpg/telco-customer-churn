@@ -13,7 +13,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Memanggil tema utama project
 ui.pasang_tema()
 
 
@@ -45,7 +44,7 @@ section[data-testid="stSidebar"] {
     );
 }
 
-/* Sidebar text */
+/* Tulisan sidebar */
 section[data-testid="stSidebar"] p,
 section[data-testid="stSidebar"] span,
 section[data-testid="stSidebar"] label {
@@ -105,14 +104,6 @@ section[data-testid="stSidebar"] label {
     font-size: 14px;
 }
 
-/* Footer */
-.telco-footer {
-    color: #8994A8;
-    font-size: 11px;
-    text-align: center;
-    padding: 15px 0;
-}
-
 </style>
 """, unsafe_allow_html=True)
 
@@ -121,21 +112,19 @@ section[data-testid="stSidebar"] label {
 # 3. HEADER APLIKASI
 # ==========================================
 
-
-st.markdown("""
+st.html("""
 <div class="telco-header">
-<div class="telco-label">
-MACHINE LEARNING · CUSTOMER ANALYTICS
+    <div class="telco-label">
+        MACHINE LEARNING · CUSTOMER ANALYTICS
+    </div>
+    <div class="telco-title">
+        📡 TELCO CHURN ANALYTICS
+    </div>
+    <div class="telco-subtitle">
+        Customer Behavior Analysis & Intelligent Churn Prediction
+    </div>
 </div>
-<div class="telco-title">
-📡 TELCO CHURN ANALYTICS
-</div>
-<div class="telco-subtitle">
-Customer Behavior Analysis & Intelligent Churn Prediction
-</div>
-</div>
-""", unsafe_allow_html=True)
-
+""")
 
 
 # ==========================================
@@ -143,76 +132,61 @@ Customer Behavior Analysis & Intelligent Churn Prediction
 # ==========================================
 
 halaman = {
-
     "OVERVIEW": [
-
         st.Page(
             "halaman/beranda.py",
             title="Beranda",
             icon=":material/home:",
             default=True
         ),
-
         st.Page(
             "halaman/dataset.py",
             title="Tentang Dataset",
             icon=":material/database:"
         ),
-
         st.Page(
             "halaman/eda.py",
             title="Eksplorasi Data (EDA)",
             icon=":material/bar_chart:"
         ),
-
     ],
 
     "DATA PROCESSING & MODEL": [
-
         st.Page(
             "halaman/preprocessing.py",
             title="Preprocessing",
             icon=":material/tune:"
         ),
-
         st.Page(
             "halaman/pca.py",
             title="Reduksi Dimensi (PCA)",
             icon=":material/scatter_plot:"
         ),
-
         st.Page(
             "halaman/modelling.py",
             title="Modelling & Evaluasi",
             icon=":material/model_training:"
         ),
-
     ],
 
     "CHURN PREDICTION": [
-
         st.Page(
             "halaman/prediksi.py",
             title="Prediksi Satu Pelanggan",
             icon=":material/person_search:"
         ),
-
         st.Page(
             "halaman/massal.py",
             title="Prediksi Massal (CSV)",
             icon=":material/upload_file:"
         ),
-
         st.Page(
             "halaman/kesimpulan.py",
             title="Kesimpulan & Saran",
             icon=":material/task_alt:"
         ),
-
     ]
-
 }
-
 
 
 # ==========================================
@@ -221,17 +195,26 @@ halaman = {
 
 with st.sidebar:
 
-    st.markdown("""
-<div style="text-align:center; padding:18px 5px;">
-<div style="font-size:42px;">📡</div>
-<div style="font-size:20px; font-weight:800; color:white; letter-spacing:1px;">
-TELCO INSIGHT
-</div>
-<div style="font-size:10px; color:#AFC8FF; letter-spacing:2px;">
-CUSTOMER ANALYTICS
-</div>
-</div>
-""", unsafe_allow_html=True)
+    st.html("""
+    <div style="text-align:center; padding:18px 5px;">
+        <div style="font-size:42px;">📡</div>
+        <div style="
+            font-size:20px;
+            font-weight:800;
+            color:white;
+            letter-spacing:1px;
+        ">
+            TELCO INSIGHT
+        </div>
+        <div style="
+            font-size:10px;
+            color:#AFC8FF;
+            letter-spacing:2px;
+        ">
+            CUSTOMER ANALYTICS
+        </div>
+    </div>
+    """)
 
     st.divider()
 
@@ -251,18 +234,24 @@ CUSTOMER ANALYTICS
 
     st.divider()
 
-    st.markdown("""
-<div style="background:rgba(255,255,255,0.08); padding:13px; border-radius:10px; text-align:center;">
-<div style="color:#AFC8FF;font-size:10px;">POWERED BY</div>
-<div style="color:white;font-weight:700;">
-PYTHON · STREAMLIT · MACHINE LEARNING
-</div>
-</div>
-""", unsafe_allow_html=True)
+    st.html("""
+    <div style="
+        background:rgba(255,255,255,0.08);
+        padding:13px;
+        border-radius:10px;
+        text-align:center;
+    ">
+        <div style="color:#AFC8FF;font-size:10px;">
+            POWERED BY
+        </div>
+        <div style="color:white;font-weight:700;">
+            PYTHON · STREAMLIT · MACHINE LEARNING
+        </div>
+    </div>
+    """)
 
     st.markdown("")
     st.caption("© 2026 · TELCO CHURN ANALYTICS")
-
 
 
 # ==========================================
