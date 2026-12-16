@@ -214,13 +214,14 @@ halaman = {
 }
 
 
+
 # ==========================================
 # 5. SIDEBAR
 # ==========================================
 
 with st.sidebar:
 
-st.markdown("""
+    st.markdown("""
 <div style="text-align:center; padding:18px 5px;">
 <div style="font-size:42px;">📡</div>
 <div style="font-size:20px; font-weight:800; color:white; letter-spacing:1px;">
@@ -231,7 +232,6 @@ CUSTOMER ANALYTICS
 </div>
 </div>
 """, unsafe_allow_html=True)
-
 
     st.divider()
 
@@ -251,8 +251,7 @@ CUSTOMER ANALYTICS
 
     st.divider()
 
-   
-st.markdown("""
+    st.markdown("""
 <div style="background:rgba(255,255,255,0.08); padding:13px; border-radius:10px; text-align:center;">
 <div style="color:#AFC8FF;font-size:10px;">POWERED BY</div>
 <div style="color:white;font-weight:700;">
@@ -261,10 +260,9 @@ PYTHON · STREAMLIT · MACHINE LEARNING
 </div>
 """, unsafe_allow_html=True)
 
-
     st.markdown("")
-
     st.caption("© 2026 · TELCO CHURN ANALYTICS")
+
 
 
 # ==========================================
