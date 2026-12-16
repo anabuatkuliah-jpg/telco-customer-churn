@@ -121,23 +121,21 @@ section[data-testid="stSidebar"] label {
 # 3. HEADER APLIKASI
 # ==========================================
 
+
 st.markdown("""
 <div class="telco-header">
-
-    <div class="telco-label">
-        MACHINE LEARNING · CUSTOMER ANALYTICS
-    </div>
-
-    <div class="telco-title">
-        📡 TELCO CHURN ANALYTICS
-    </div>
-
-    <div class="telco-subtitle">
-        Customer Behavior Analysis & Intelligent Churn Prediction
-    </div>
-
+<div class="telco-label">
+MACHINE LEARNING · CUSTOMER ANALYTICS
+</div>
+<div class="telco-title">
+📡 TELCO CHURN ANALYTICS
+</div>
+<div class="telco-subtitle">
+Customer Behavior Analysis & Intelligent Churn Prediction
+</div>
 </div>
 """, unsafe_allow_html=True)
+
 
 
 # ==========================================
@@ -222,30 +220,18 @@ halaman = {
 
 with st.sidebar:
 
-    st.markdown("""
-    <div style="text-align:center; padding:18px 5px;">
+st.markdown("""
+<div style="text-align:center; padding:18px 5px;">
+<div style="font-size:42px;">📡</div>
+<div style="font-size:20px; font-weight:800; color:white; letter-spacing:1px;">
+TELCO INSIGHT
+</div>
+<div style="font-size:10px; color:#AFC8FF; letter-spacing:2px;">
+CUSTOMER ANALYTICS
+</div>
+</div>
+""", unsafe_allow_html=True)
 
-        <div style="font-size:42px;">📡</div>
-
-        <div style="
-            font-size:20px;
-            font-weight:800;
-            color:white;
-            letter-spacing:1px;
-        ">
-            TELCO INSIGHT
-        </div>
-
-        <div style="
-            font-size:10px;
-            color:#AFC8FF;
-            letter-spacing:2px;
-        ">
-            CUSTOMER ANALYTICS
-        </div>
-
-    </div>
-    """, unsafe_allow_html=True)
 
     st.divider()
 
@@ -265,21 +251,16 @@ with st.sidebar:
 
     st.divider()
 
-    st.markdown("""
-    <div style="
-        background:rgba(255,255,255,0.08);
-        padding:13px;
-        border-radius:10px;
-        text-align:center;
-    ">
-        <div style="color:#AFC8FF;font-size:10px;">
-            POWERED BY
-        </div>
-        <div style="color:white;font-weight:700;">
-            PYTHON · STREAMLIT · MACHINE LEARNING
-        </div>
-    </div>
-    """, unsafe_allow_html=True)
+   
+st.markdown("""
+<div style="background:rgba(255,255,255,0.08); padding:13px; border-radius:10px; text-align:center;">
+<div style="color:#AFC8FF;font-size:10px;">POWERED BY</div>
+<div style="color:white;font-weight:700;">
+PYTHON · STREAMLIT · MACHINE LEARNING
+</div>
+</div>
+""", unsafe_allow_html=True)
+
 
     st.markdown("")
 
